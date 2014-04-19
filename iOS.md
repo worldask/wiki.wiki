@@ -1,0 +1,35 @@
+## 概述
+* [旧版本的iOS SDK](http://tangqiaoboy.blog.163.com/blog/static/116114258201191323919494/)
+* [iOS7中容易被忽视的新特性](http://www.cocoachina.com/gamedev/misc/2014/0117/7715.html)
+* [iPhone Web App开发入门](http://wsd.tencent.com/2010/07/web-iphone-app-develop.html)
+* [设计师应该了解的iOS应用开发基础知识](http://beforweb.com/node/120)
+* [黑苹果 OS X Mountain Lion 大集合](http://bbs.pcbeta.com/viewthread-1064870-1-1.html)
+
+## 教程
+* [iOS开发教程：Storyboard全解析](http://www.dasheyin.com/ios_kai_fa_jiao_cheng_storyboard_quan_jie_xi_-_di_yi_bu_fen.html)
+* [Storyboard的简单使用](http://my.oschina.net/plumsoft/blog/53886)
+* [代码手写UI，xib和StoryBoard间的博弈，以及Interface Builder的一些小技巧](http://onevcat.com/2013/12/code-vs-xib-vs-storyboard/)
+* [Xcode LLDB Debug教程](http://my.oschina.net/notting/blog/115294)
+* [打包应用程序](http://my.oschina.net/plumsoft/blog/77514)
+
+## 第三方框架
+* [AFNetworking](https://github.com/AFNetworking/AFNetworking)
+* [RestKit](https://github.com/RestKit/RestKit) 
+    * [restkit的使用教程](http://www.raywenderlich.com/zh-hans/20600/restkit的使用教程)
+* [iOS-boilerplate](https://github.com/gimenete/iOS-boilerplate)
+* [一些资源集合](http://ruby-china.org/topics/7853)
+* [ReactiveCocoa – iOS开发的新框架](http://blog.jobbole.com/62283/)
+
+## UI
+* [ratchet](http://maker.github.io/ratchet/)
+* [几种典型的 iOS 应用界面的交互框架各自的优缺点是什么？](http://www.zhihu.com/question/21430811/answer/18218742)
+
+## 资源
+* [Git Hub](https://github.com/search?l=Objective-C&o=desc&q=Objective-C&s=stars&type=Repositories)
+* [oschina](http://www.oschina.net/ios/codingList)
+* [Code4App](http://code4app.com)
+* [iOS开发者有价值的工具集](http://blog.jobbole.com/62291/)
+
+## 参考
+* [iOS 开发者必不可少的 75 个工具](http://www.alibuybuy.com/posts/82999.html)
+    
