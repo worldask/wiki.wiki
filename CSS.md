@@ -14,7 +14,7 @@
 * [一些CSS使用技巧](http://www.ruanyifeng.com/blog/2010/03/css_cookbook.html)
 * [div模拟textarea实现高度自适应](http://www.zhangxinxu.com/wordpress/?p=1362)
 * [inline-blcok 前世今生](http://ued.taobao.com/blog/2012/08/15/inline-blcok/)
-* 
+
 ## 规范
 * [CSS命名准则和方法](http://www.blueidea.com/tech/web/2010/7972.asp)
 * [19UED前端CSS代码规范 V1.0](http://blog.19ued.com/?p=1507)
@@ -26,6 +26,7 @@
 ## 兼容性
 * [浏览器 CSS & JS Hack 手册](http://www.cnblogs.com/lhb25/archive/2013/03/11/browser-css-js-hacks-browserhacks.html)
 * [让CSS在各浏览器获得一致效果](http://necolas.github.com/normalize.css/)
+* [那些年我们一起清除过的浮动](http://www.cnblogs.com/lhb25/p/story-of-clear-float.html)
 
 ## 工具
 * [15个CSS框架](http://www.iwanna.cn/archives/2010/12/22/6152/)
