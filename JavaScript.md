@@ -4,6 +4,7 @@
 * [历史](http://www.ruanyifeng.com/blog/2011/06/birth_of_javascript.html) [ 缺陷](http://www.ruanyifeng.com/blog/2011/06/10_design_defects_in_javascript.html)
 * [CommonJS Modules规范](http://www.commonjs.org/specs/modules/1.0/)
 * [ECMAScript 5 compatibility table](http://kangax.github.io/es5-compat-table/) [ECMAScript 6 compatibility table](http://kangax.github.io/es5-compat-table/es6/)
+* 阮一峰[ECMAScript 6 入门](http://es6.ruanyifeng.com)
 * [为什么移动Web应用程序很慢（译）](http://www.cnblogs.com/codemood/p/3213459.html) [原文](http://sealedabstract.com/rants/why-mobile-web-apps-are-slow/)
 
 ## 知识点
