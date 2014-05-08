@@ -18,6 +18,7 @@
 * [关于Android界面设计](http://www.alibuybuy.com/posts/62209.html)
 * [Android手机开发：初级优化](http://blog.csdn.net/hustspy1990/article/details/6748594)
 * [Android app开发小结](http://tech.techweb.com.cn/thread-470205-1-1.html)
+* [iOS程序员必须知道的Android要点](http://blog.jobbole.com/67098/)
 
 ## 工具
 * [Remote Debugging Chrome on Android](https://developers.google.com/chrome-developer-tools/docs/remote-debugging)
