@@ -6,6 +6,7 @@
 * [Ruby QuickRef](http://www.zenspider.com/Languages/Ruby/QuickRef.html)
 * [Ruby Doc](http://ruby-doc.com/docs/ProgrammingRuby/)
 * [Ruby on Rails API](http://api.rubyonrails.org)
+* [Capybara](http://rubydoc.info/github/jnicklas/capybara/master)
 
 ## 风格指南
 * Ruby 风格指南 [英文版](https://github.com/bbatsov/ruby-style-guide) [中文版](https://github.com/JuanitoFatas/ruby-style-guide/blob/master/README-zhCN.md)
