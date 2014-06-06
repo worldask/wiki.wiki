@@ -65,3 +65,5 @@
 * 题目
     * [php程序员面试题目](http://obatu.sinaapp.com/php-programmer-interview-questions/)
     * [三套笔试题目](http://obatu.sinaapp.com/three-sets-of-written-questions/)
+* 资源
+    * [WordPress 速查手册](http://www.cnblogs.com/lhb25/p/20-wordpress-cheat-sheets.html)
