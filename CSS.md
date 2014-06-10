@@ -18,6 +18,7 @@
 ## 规范
 * [CSS命名准则和方法](http://www.blueidea.com/tech/web/2010/7972.asp)
 * [19UED前端CSS代码规范 V1.0](http://blog.19ued.com/?p=1507)
+* [如何写好CSS？](http://blog.segmentfault.com/tychio/1190000000531277)
 
 ## CSS3
 * [各种图形](http://css-tricks.com/examples/ShapesOfCSS/?=derp)
