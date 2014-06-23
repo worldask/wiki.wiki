@@ -33,6 +33,7 @@
 
 ## 第三方
 * 框架
+    * [windows上安装Laravel](http://www.wikihow.com/Install-Laravel-Framework-in-Windows)
     * [Zend Framework](http://www.zend.com/)  [手册](http://www.zfchina.org/manual/zh/index.html)  
     * [YiiFramework](http://yii.yiichina.org/)
     * [DoitPHP](http://www.oschina.net/p/DoitPHP)  [手册](http://www.doitphp.com/documentation/index.html)  
