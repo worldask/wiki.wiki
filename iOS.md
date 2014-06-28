@@ -3,7 +3,7 @@
 * [iOS7中容易被忽视的新特性](http://www.cocoachina.com/gamedev/misc/2014/0117/7715.html)
 * [iPhone Web App开发入门](http://wsd.tencent.com/2010/07/web-iphone-app-develop.html)
 * [设计师应该了解的iOS应用开发基础知识](http://beforweb.com/node/120)
-* [黑苹果 OS X Mountain Lion 大集合](http://bbs.pcbeta.com/viewthread-1064870-1-1.html)
+* [iOS 进化史](http://tech2ipo.com/71246)
 
 ## 教程
 * [iOS开发教程：Storyboard全解析](http://www.dasheyin.com/ios_kai_fa_jiao_cheng_storyboard_quan_jie_xi_-_di_yi_bu_fen.html)
