@@ -9,6 +9,7 @@
 * [iOS开发教程：Storyboard全解析](http://www.dasheyin.com/ios_kai_fa_jiao_cheng_storyboard_quan_jie_xi_-_di_yi_bu_fen.html)
 * [Storyboard的简单使用](http://my.oschina.net/plumsoft/blog/53886)
 * [代码手写UI，xib和StoryBoard间的博弈，以及Interface Builder的一些小技巧](http://onevcat.com/2013/12/code-vs-xib-vs-storyboard/)
+* [Beginning UICollectionView In iOS 6](http://www.raywenderlich.com/22324/beginning-uicollectionview-in-ios-6-part-12)
 * [Xcode LLDB Debug教程](http://my.oschina.net/notting/blog/115294)
 * [打包应用程序](http://my.oschina.net/plumsoft/blog/77514)
 
