@@ -38,6 +38,8 @@
     * [Backbone.js](http://backbonejs.org/) [Backbone Tutorials](http://backbonetutorials.com/) [中文文档](http://www.csser.com/tools/backbone/backbone.js.html)
 * [Prototype.js](http://www.prototypejs.org/)
 * [Underscore.js](http://underscorejs.org/)
+* 图片上传
+    * [WebUploader](http://fex-team.github.io/webuploader/demo.html)
 
 ## 知识点
 * [获取页面元素的位置](http://www.ruanyifeng.com/blog/2009/09/find_element_s_position_using_javascript.html)
