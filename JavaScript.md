@@ -41,9 +41,10 @@
 * 图片上传
     * [WebUploader](http://fex-team.github.io/webuploader/demo.html)
 
-## 知识点
+## 难点
 * [获取页面元素的位置](http://www.ruanyifeng.com/blog/2009/09/find_element_s_position_using_javascript.html)
 * [javascript图片预加载技术](http://www.planeart.cn/?p=1121)
+* [父子页面之间跨域通信的方法](http://blog.jobbole.com/75036/)
 
 ## 工具
 * [Google JS Test](http://www.oschina.net/p/google-js-test)是一个运行于V8 JavaScript引擎下的Javascript单元测试框架，其在Google内部负责对Chrome的快速JS执行速度进行测试，现在Google以开源工程开放大家使用。
