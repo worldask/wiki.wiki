@@ -33,6 +33,13 @@
 * [BootStrap](http://getbootstrap.com/)
 * [Foundation](http://foundation.zurb.com/)
 * [960 Grid System](http://960.gs/) [unsemantic](http://unsemantic.com/)
+
+## SASS
+* [SASS用法指南](http://www.ruanyifeng.com/blog/2012/06/sass.html)
+* [Compass用法指南](http://www.ruanyifeng.com/blog/2012/11/compass.html)
+* [编写Sass的八个技巧](http://www.w3cplus.com/preprocessor/8-tips-help-get-best-sass.html)
+
+
 ## 工具
 * [15个CSS框架](http://www.iwanna.cn/archives/2010/12/22/6152/)
 * [8款非常有用的CSS工具](http://www.cnbeta.com/articles/150250.htm)
