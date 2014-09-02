@@ -14,7 +14,7 @@
 ## Rails
 * [Ruby on Rails 教程](http://railstutorial-china.org)
 * [Rails Assets](https://rails-assets.org/)
-* [Slim](http://rdoc.info/gems/slim/frames)
+* [官网](http://slim-lang.com/) [文档](http://rdoc.info/gems/slim/frames)
 * [Haml](http://haml.info/)
 
 ## 版本说明
