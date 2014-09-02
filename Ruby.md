@@ -1,6 +1,9 @@
 ## 教程
-* [Ruby on Rails 教程](http://railstutorial-china.org)
 * [笨方法学 Ruby](http://lrthw.github.com/)。这本在线电子书是 Learn Ruby The Hard Way 的繁体中文翻译，也是 Zed Shaw 写的 Learn XXX The Hard Way 系列中的一本
+
+## 风格指南
+* Ruby 风格指南 [英文版](https://github.com/bbatsov/ruby-style-guide) [中文版](https://github.com/JuanitoFatas/ruby-style-guide/blob/master/README-zhCN.md)
+* Rails 风格指南 [英文版](https://github.com/bbatsov/rails-style-guide) [中文版](https://github.com/JuanitoFatas/rails-style-guide/blob/master/README-zhCN.md)
 
 ## 参考
 * [Ruby QuickRef](http://www.zenspider.com/Languages/Ruby/QuickRef.html)
@@ -8,10 +11,11 @@
 * [Ruby on Rails API](http://api.rubyonrails.org)
 * [Capybara](http://rubydoc.info/github/jnicklas/capybara/master)
 
-## 风格指南
-* Ruby 风格指南 [英文版](https://github.com/bbatsov/ruby-style-guide) [中文版](https://github.com/JuanitoFatas/ruby-style-guide/blob/master/README-zhCN.md)
-* Rails 风格指南 [英文版](https://github.com/bbatsov/rails-style-guide) [中文版](https://github.com/JuanitoFatas/rails-style-guide/blob/master/README-zhCN.md)
-
+## Rails
+* [Ruby on Rails 教程](http://railstutorial-china.org)
+* [Rails Assets](https://rails-assets.org/)
+* [Slim](http://rdoc.info/gems/slim/frames)
+* [Haml](http://haml.info/)
 
 ## 版本说明
 * [Ruby 2.0](https://www.ruby-lang.org/en/news/2013/02/24/ruby-2-0-0-p0-is-released/) [中文版](http://xiewenwei.net/blog/2013/05/05/new-features-of-ruby-2-dot-0/)
