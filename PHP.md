@@ -51,6 +51,10 @@
     * [php-utf8](http://php-utf8.61924.nl/)
     * [中文分词PHP扩展 MFSOU](http://www.oschina.net/p/mfsou)
     * [SimpleSearch(SPS)](http://www.500ju.com/simplesearch/) 是在linux平台下使用c/c++开发，专为PHP开发人员而研发的一款搜索引擎，其基于Xapian开发，目标是让所有PHP开发人员都很容易解决百万级数量以上的全文检索需求。
+* BDD
+    * [PHPSpec](http://www.phpspec.net/)
+    * [Behat](http://behat.org/)
+    * [CodeCeption](http://codeception.com/)
 
 ## 技巧
 * [PHP分页技术的代码和示例](http://coolshell.cn/articles/5160.html)
