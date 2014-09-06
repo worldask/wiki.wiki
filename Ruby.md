@@ -16,6 +16,7 @@
 * [Rails Assets](https://rails-assets.org/)
 * [官网](http://slim-lang.com/) [文档](http://rdoc.info/gems/slim/frames)
 * [Haml](http://haml.info/)
+* [AngularJS with Ruby on Rails](http://angular-rails.com/)
 
 ## 版本说明
 * [Ruby 2.0](https://www.ruby-lang.org/en/news/2013/02/24/ruby-2-0-0-p0-is-released/) [中文版](http://xiewenwei.net/blog/2013/05/05/new-features-of-ruby-2-dot-0/)
