@@ -10,6 +10,7 @@
 * [Ruby Doc](http://ruby-doc.com/docs/ProgrammingRuby/)
 * [Ruby on Rails API](http://api.rubyonrails.org)
 * [Capybara](http://rubydoc.info/github/jnicklas/capybara/master)
+* [rspec](http://rspec.info)
 
 ## Rails
 * [Ruby on Rails 教程](http://railstutorial-china.org)
