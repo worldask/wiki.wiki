@@ -49,6 +49,7 @@
 * [10种方式实现跨域资源的共享](http://www.ued163.com/1800/10%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0%E8%B7%A8%E5%9F%9F%E8%B5%84%E6%BA%90%E7%9A%84%E5%85%B1%E4%BA%AB/)
 
 ## 工具
+* [List of JavaScript Build Tools](https://gist.github.com/callumacrae/9231589)
 * [Google JS Test](http://www.oschina.net/p/google-js-test)是一个运行于V8 JavaScript引擎下的Javascript单元测试框架，其在Google内部负责对Chrome的快速JS执行速度进行测试，现在Google以开源工程开放大家使用。
 * [Fl](https://github.com/welefen/fl)(Font-end Language Helper)是一个支持smarty语法的前端语言(html、css、js)词法分析、编码检查、美化、压缩的工具。
 * [文档生成器](https://code.google.com/p/jsdoc-toolkit/)
