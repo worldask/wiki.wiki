@@ -2,9 +2,10 @@
 * [参考手册](http://www.w3school.com.cn/js/js_reference.asp)
 * [DOM](http://www.w3.org/DOM/DOMTR)
 * [历史](http://www.ruanyifeng.com/blog/2011/06/birth_of_javascript.html) [ 缺陷](http://www.ruanyifeng.com/blog/2011/06/10_design_defects_in_javascript.html)
-* [CommonJS Modules规范](http://www.commonjs.org/specs/modules/1.0/)
 * [ECMAScript 5 compatibility table](http://kangax.github.io/es5-compat-table/) [ECMAScript 6 compatibility table](http://kangax.github.io/es5-compat-table/es6/)
+* [Annotated ECMAScript 5.1](http://es5.github.io/)
 * 阮一峰[ECMAScript 6 入门](http://es6.ruanyifeng.com)
+* [CommonJS Modules规范](http://www.commonjs.org/specs/modules/1.0/)
 * [为什么移动Web应用程序很慢（译）](http://www.cnblogs.com/codemood/p/3213459.html) [原文](http://sealedabstract.com/rants/why-mobile-web-apps-are-slow/)
 
 ## 知识点
@@ -20,10 +21,8 @@
 ## 教程
 * [JavaScript秘密花园](http://bonsaiden.github.io/JavaScript-Garden/zh/)
 * 阮一峰写的[JavaScript 标准参考教程](http://javascript.ruanyifeng.com/)
+* [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS)
 * [汤姆大叔：深入理解JavaScript系列](http://www.cnblogs.com/TomXu/archive/2011/12/15/2288411.html)
-* 使用JavaScript和Canvas开发游戏 [一](http://www.cn-cuckoo.com/2011/08/10/game-development-with-javascript-and-the-canvas-element-2554.html) [二](http://www.cn-cuckoo.com/2011/08/11/game-development-with-javascript-and-the-canvas-element-2-2585.html) [三](http://www.cn-cuckoo.com/2011/08/14/game-development-with-javascript-and-the-canvas-element-3-2604.html) [四](http://www.cn-cuckoo.com/2011/08/15/game-development-with-javascript-and-the-canvas-element-4-2639.html) [五](http://www.cn-cuckoo.com/2011/08/17/game-development-with-javascript-and-the-canvas-element-5-2645.html)
-* 用cocos2d制作塔防游戏  [一](http://www.cnblogs.com/andyque/archive/2011/07/10/2102401.html) [二](http://www.cnblogs.com/andyque/archive/2011/07/10/2102407.html) [三](http://www.cnblogs.com/andyque/archive/2011/07/10/2102409.html)
-* [Jscex制作愤怒的小鸟](http://www.cnblogs.com/iamzhanglei/archive/2011/08/24/2151473.html)
 
 ## 库/框架
 * [JavaScript基础工具清单](http://blog.jobbole.com/64771/)
@@ -81,3 +80,7 @@
 * [日历](http://www.web-delicious.com/jquery-plugins-demo/wdDatePicker/sample.htm) 
 * [Google Canlendar实现](http://www.web-delicious.com/jquery-plugins-demo/wdCalendar/sample.php)
 * [html5动画](http://www.createjs.com/#!/TweenJS)
+
+* 使用JavaScript和Canvas开发游戏 [一](http://www.cn-cuckoo.com/2011/08/10/game-development-with-javascript-and-the-canvas-element-2554.html) [二](http://www.cn-cuckoo.com/2011/08/11/game-development-with-javascript-and-the-canvas-element-2-2585.html) [三](http://www.cn-cuckoo.com/2011/08/14/game-development-with-javascript-and-the-canvas-element-3-2604.html) [四](http://www.cn-cuckoo.com/2011/08/15/game-development-with-javascript-and-the-canvas-element-4-2639.html) [五](http://www.cn-cuckoo.com/2011/08/17/game-development-with-javascript-and-the-canvas-element-5-2645.html)
+* 用cocos2d制作塔防游戏  [一](http://www.cnblogs.com/andyque/archive/2011/07/10/2102401.html) [二](http://www.cnblogs.com/andyque/archive/2011/07/10/2102407.html) [三](http://www.cnblogs.com/andyque/archive/2011/07/10/2102409.html)
+* [Jscex制作愤怒的小鸟](http://www.cnblogs.com/iamzhanglei/archive/2011/08/24/2151473.html)
