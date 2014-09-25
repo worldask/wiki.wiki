@@ -39,6 +39,7 @@
     * [Backbone.js](http://backbonejs.org/) [Backbone Tutorials](http://backbonetutorials.com/) [中文文档](http://www.csser.com/tools/backbone/backbone.js.html)
 * [Prototype.js](http://www.prototypejs.org/)
 * [Underscore.js](http://underscorejs.org/)
+* [构建自己的AngularJS，第一部分：Scope和Digest](http://www.ituring.com.cn/article/39865#)
 * 图片上传
     * [WebUploader](http://fex-team.github.io/webuploader/demo.html)
 
