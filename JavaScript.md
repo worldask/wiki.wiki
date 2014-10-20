@@ -56,11 +56,6 @@
 * [文档生成器](https://code.google.com/p/jsdoc-toolkit/)
 * [CoffeeScript](http://jashkenas.github.com/coffee-script/) is a little language that compiles into JavaScript. 
 * [Log4Jse](https://github.com/ijse/Log4Jse) 是一个非常简洁、可定制的Javascript日志输出管理工具。
-* 在线编辑
-    * [jsfiddle](http://jsfiddle.net/)
-    * [plnkr](http://plnkr.co/)
-    * [jsbin](http://jsbin.com/)
-    * [codepen](http://codepen.io/leison/pen/KeAJa)
 
 ## 用于服务端的JS
 * [node.js](http://nodejs.org/) [中文简介](http://jayli.github.com/whatisnode/index.html)
