@@ -51,10 +51,13 @@
     * [php-utf8](http://php-utf8.61924.nl/)
     * [中文分词PHP扩展 MFSOU](http://www.oschina.net/p/mfsou)
     * [SimpleSearch(SPS)](http://www.500ju.com/simplesearch/) 是在linux平台下使用c/c++开发，专为PHP开发人员而研发的一款搜索引擎，其基于Xapian开发，目标是让所有PHP开发人员都很容易解决百万级数量以上的全文检索需求。
-* TDD/BDD
+
+## TDD/BDD
     * [PHPSpec](http://www.phpspec.net/)
     * [Behat](http://behat.org/)
     * [CodeCeption](http://codeception.com/) [PHP 行为测试工具 Codeception 介绍](http://phphub.org/topics/25)
+    * [Peridot](http://peridot-php.github.io/) is a modern testing tool for PHP 5.4+
+    * [Anbu](https://github.com/daylerees/anbu) profiler for the Laravel PHP Framework.
     * [PHP开源项目使用Travis CI进行持续集成](http://avnpc.com/pages/php-open-source-project-plus-travis-ci)
 
 ## 技巧
