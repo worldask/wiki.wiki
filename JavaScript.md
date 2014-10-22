@@ -80,3 +80,4 @@
 * 使用JavaScript和Canvas开发游戏 [一](http://www.cn-cuckoo.com/2011/08/10/game-development-with-javascript-and-the-canvas-element-2554.html) [二](http://www.cn-cuckoo.com/2011/08/11/game-development-with-javascript-and-the-canvas-element-2-2585.html) [三](http://www.cn-cuckoo.com/2011/08/14/game-development-with-javascript-and-the-canvas-element-3-2604.html) [四](http://www.cn-cuckoo.com/2011/08/15/game-development-with-javascript-and-the-canvas-element-4-2639.html) [五](http://www.cn-cuckoo.com/2011/08/17/game-development-with-javascript-and-the-canvas-element-5-2645.html)
 * 用cocos2d制作塔防游戏  [一](http://www.cnblogs.com/andyque/archive/2011/07/10/2102401.html) [二](http://www.cnblogs.com/andyque/archive/2011/07/10/2102407.html) [三](http://www.cnblogs.com/andyque/archive/2011/07/10/2102409.html)
 * [Jscex制作愤怒的小鸟](http://www.cnblogs.com/iamzhanglei/archive/2011/08/24/2151473.html)
+* [BAT及各大互联网公司2014前端笔试面试题--JavaScript篇](http://www.cnblogs.com/coco1s/p/4029708.html)
