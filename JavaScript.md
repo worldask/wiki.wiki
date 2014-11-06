@@ -48,6 +48,7 @@
 * [javascript图片预加载技术](http://www.planeart.cn/?p=1121)
 * [父子页面之间跨域通信的方法](http://blog.jobbole.com/75036/)
 * [10种方式实现跨域资源的共享](http://www.ued163.com/1800/10%E7%A7%8D%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0%E8%B7%A8%E5%9F%9F%E8%B5%84%E6%BA%90%E7%9A%84%E5%85%B1%E4%BA%AB/)
+* [探索无阻塞加载javascript脚本技术](http://www.cnblogs.com/sharpxiajun/p/4072396.html)
 
 ## 工具
 * [List of JavaScript Build Tools](https://gist.github.com/callumacrae/9231589)
