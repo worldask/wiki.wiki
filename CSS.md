@@ -51,3 +51,4 @@
 ## 参考
 * [推荐20个精美的响应式设计（Responsive Design）网站作品](http://www.cnblogs.com/lhb25/archive/2012/06/26/20-awesome-responsive-websites.html)
 * [A simple guide to responsive design](http://www.adamkaplan.me/grid/)
+* [CSS 学习资源](http://blog.jobbole.com/79370/)
