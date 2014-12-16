@@ -46,19 +46,22 @@
     * [Yaf是一个C语言编写的PHP框架](http://www.oschina.net/p/php-yaf)
 * 模板
     * [Smarty](http://www.smarty.net/)
+* 调试
+    * [Anbu](https://github.com/daylerees/anbu) profiler for the Laravel PHP Framework.
+    * [laravel-debugbar
+](https://github.com/barryvdh/laravel-debugbar)
+
+* TDD/BDD
+    * [PHPSpec](http://www.phpspec.net/)
+    * [Behat](http://behat.org/)
+    * [CodeCeption](http://codeception.com/) [PHP 行为测试工具 Codeception 介绍](http://phphub.org/topics/25)
+    * [Peridot](http://peridot-php.github.io/) is a modern testing tool for PHP 5.4+
+    * [PHP开源项目使用Travis CI进行持续集成](http://avnpc.com/pages/php-open-source-project-plus-travis-ci)
 * 其它
     * [一款ORM框架](http://www.phpactiverecord.org/)
     * [php-utf8](http://php-utf8.61924.nl/)
     * [中文分词PHP扩展 MFSOU](http://www.oschina.net/p/mfsou)
     * [SimpleSearch(SPS)](http://www.500ju.com/simplesearch/) 是在linux平台下使用c/c++开发，专为PHP开发人员而研发的一款搜索引擎，其基于Xapian开发，目标是让所有PHP开发人员都很容易解决百万级数量以上的全文检索需求。
-
-## TDD/BDD
-* [PHPSpec](http://www.phpspec.net/)
-* [Behat](http://behat.org/)
-* [CodeCeption](http://codeception.com/) [PHP 行为测试工具 Codeception 介绍](http://phphub.org/topics/25)
-* [Peridot](http://peridot-php.github.io/) is a modern testing tool for PHP 5.4+
-* [Anbu](https://github.com/daylerees/anbu) profiler for the Laravel PHP Framework.
-* [PHP开源项目使用Travis CI进行持续集成](http://avnpc.com/pages/php-open-source-project-plus-travis-ci)
 
 ## 技巧
 * [PHP分页技术的代码和示例](http://coolshell.cn/articles/5160.html)
