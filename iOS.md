@@ -5,6 +5,10 @@
 * [设计师应该了解的iOS应用开发基础知识](http://beforweb.com/node/120)
 * [iOS 进化史](http://tech2ipo.com/71246)
 
+## 设计
+* [iOS8的颜色、文字和布局学习](http://www.cocoachina.com/design/20141205/10538.html)
+* [一份设计稿支持多个尺寸？](http://www.cocoachina.com/ios/20141205/10534.html)
+
 ## 教程
 * iOS 8人机界面指南 [（一）：UI设计基础](http://isux.tencent.com/ios8-human-interface-guidelines.html) [（二）：设计策略](http://isux.tencent.com/ios8-human-interface-guidelines-design-strategies.html)
 * [iOS开发教程：Storyboard全解析](http://www.dasheyin.com/ios_kai_fa_jiao_cheng_storyboard_quan_jie_xi_-_di_yi_bu_fen.html)
@@ -16,23 +20,20 @@
 * Auto Layout [OneV: AutoLayout（自动布局）入门](http://www.onevcat.com/2012/09/autoayout/) [宇轩：为iPhone6设计自适应布局（一）](http://www.devtalking.com/articles/adaptive-layout-for-iphone6-1/) [IOS 6 自动布局 入门－1](http://blog.csdn.net/gf771115/article/details/37994323) [英文版](http://www.raywenderlich.com/20881/beginning-auto-layout-part-1-of-2)
 
 ## 第三方框架
-* [AFNetworking](https://github.com/AFNetworking/AFNetworking)
-* [RestKit](https://github.com/RestKit/RestKit) 
-    * [restkit的使用教程](http://www.raywenderlich.com/zh-hans/20600/restkit的使用教程)
-* [iOS-boilerplate](https://github.com/gimenete/iOS-boilerplate)
 * [一些资源集合](http://ruby-china.org/topics/7853)
 * [ReactiveCocoa – iOS开发的新框架](http://blog.jobbole.com/62283/)
 
 ## UI
 * [ratchet](http://maker.github.io/ratchet/)
 * [几种典型的 iOS 应用界面的交互框架各自的优缺点是什么？](http://www.zhihu.com/question/21430811/answer/18218742)
+* [手机界面模板](http://www.mobileui.cn/uiku/category/mobileui)
 
 ## 资源
 * [Git Hub](https://github.com/search?l=Objective-C&o=desc&q=Objective-C&s=stars&type=Repositories)
 * [oschina](http://www.oschina.net/ios/codingList)
 * [Code4App](http://code4app.com)
-* [iOS开发者有价值的工具集](http://blog.jobbole.com/62291/)
 
 ## 参考
+* [iOS开发者有价值的工具集](http://blog.jobbole.com/62291/)
 * [iOS 开发者必不可少的 75 个工具](http://www.alibuybuy.com/posts/82999.html)
 * [那些好用的iOS开发工具](http://blog.devtang.com/blog/2014/06/29/ios-dev-tools/)
