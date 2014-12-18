@@ -24,7 +24,7 @@
 * [ReactiveCocoa – iOS开发的新框架](http://blog.jobbole.com/62283/)
 
 ## UI
-* [ratchet](http://maker.github.io/ratchet/)
+* [ratchet](http://goratchet.com/)
 * [几种典型的 iOS 应用界面的交互框架各自的优缺点是什么？](http://www.zhihu.com/question/21430811/answer/18218742)
 * [手机界面模板](http://www.mobileui.cn/uiku/category/mobileui)
 
