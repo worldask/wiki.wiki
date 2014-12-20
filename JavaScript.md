@@ -44,6 +44,7 @@
     * [WebUploader](http://fex-team.github.io/webuploader/demo.html)
 
 ## 难点
+* 谈谈javascript语法里一些难点问题 [一](http://blog.jobbole.com/81010/) [二](http://blog.jobbole.com/81011/) [三](http://blog.jobbole.com/81018/)
 * [获取页面元素的位置](http://www.ruanyifeng.com/blog/2009/09/find_element_s_position_using_javascript.html)
 * [javascript图片预加载技术](http://www.planeart.cn/?p=1121)
 * [父子页面之间跨域通信的方法](http://blog.jobbole.com/75036/)
