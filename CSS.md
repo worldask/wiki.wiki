@@ -15,6 +15,7 @@
 * [div模拟textarea实现高度自适应](http://www.zhangxinxu.com/wordpress/?p=1362)
 * [inline-blcok 前世今生](http://ued.taobao.com/blog/2012/08/15/inline-blcok/)
 * [那些年我们一起清除过的浮动](http://www.cnblogs.com/lhb25/p/story-of-clear-float.html)
+* [CSS居中完全指南](http://css-tricks.com/centering-css-complete-guide/)
 
 ## 规范
 * [CSS命名准则和方法](http://www.blueidea.com/tech/web/2010/7972.asp)
