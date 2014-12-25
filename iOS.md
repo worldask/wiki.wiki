@@ -8,6 +8,7 @@
 ## 设计
 * [iOS8的颜色、文字和布局学习](http://www.cocoachina.com/design/20141205/10538.html)
 * [一份设计稿支持多个尺寸？](http://www.cocoachina.com/ios/20141205/10534.html)
+* [iPhone 6 屏幕揭秘](http://www.leiphone.com/news/201412/AGicctn7WvYlxFXB.html)
 
 ## 教程
 * iOS 8人机界面指南 [（一）：UI设计基础](http://isux.tencent.com/ios8-human-interface-guidelines.html) [（二）：设计策略](http://isux.tencent.com/ios8-human-interface-guidelines-design-strategies.html)
