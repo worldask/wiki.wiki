@@ -19,6 +19,7 @@
 * [Xcode LLDB Debug教程](http://my.oschina.net/notting/blog/115294)
 * [打包应用程序](http://my.oschina.net/plumsoft/blog/77514)
 * Auto Layout [OneV: AutoLayout（自动布局）入门](http://www.onevcat.com/2012/09/autoayout/) [宇轩：为iPhone6设计自适应布局（一）](http://www.devtalking.com/articles/adaptive-layout-for-iphone6-1/) [IOS 6 自动布局 入门－1](http://blog.csdn.net/gf771115/article/details/37994323) [英文版](http://www.raywenderlich.com/20881/beginning-auto-layout-part-1-of-2)
+* [ADAPTIVE LAYOUTS FOR iPHONE 6](http://mathewsanders.com/designing-adaptive-layouts-for-iphone-6-plus/)
 
 ## 第三方框架
 * [一些资源集合](http://ruby-china.org/topics/7853)
