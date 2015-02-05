@@ -19,8 +19,7 @@
     * [Unix 基本命令](http://blog.csdn.net/cwallow/article/details/7302926)
 * Shell
     * [認識與學習 BASH](http://linux.vbird.org/linux_basic/0320bash.php#bash)
-    * [VIM教程](http://www.linuxsir.org/bbs/showthread.php?t=194868)
-    * [vi编辑器](http://blog.csdn.net/zhaoxinglei0309/article/details/7057064)
+    * [Y分钟学Bash](http://segmentfault.com/blog/news/1190000000405060)
     * [创建与解压zip, tar, tar.gz和tar.bz2](http://blog.tangjianwei.com/2009/01/02/how-to-create-and-extract-zip-tar-targz-and-tarbz2-files-in-linux/)
 * 操作系统通信
    * [Linux环境进程间通信](https://www.ibm.com/developerworks/mydeveloperworks/bookmarks/html?ps=25&base=%25http%3A%2F%2Fwww.ibm.com%2Fdeveloperworks%2Fcn%2Flinux%2F%25&tag=linux%E7%8E%AF%E5%A2%83%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1&lang=zh)
