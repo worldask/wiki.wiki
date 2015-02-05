@@ -37,6 +37,10 @@
 * [oschina](http://www.oschina.net/ios/codingList)
 * [Code4App](http://code4app.com)
 
+## 技巧
+* [iOS可执行文件瘦身方法](http://blog.cnbang.net/tech/2544/)
+* [iOS开发的一些奇巧淫技](http://www.cocoachina.com/ios/20141229/10783.html)
+
 ## 参考
 * [iOS开发者有价值的工具集](http://blog.jobbole.com/62291/)
 * [iOS 开发者必不可少的 75 个工具](http://www.alibuybuy.com/posts/82999.html)
