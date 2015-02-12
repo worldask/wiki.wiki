@@ -9,6 +9,7 @@
 * [iOS8的颜色、文字和布局学习](http://www.cocoachina.com/design/20141205/10538.html)
 * [一份设计稿支持多个尺寸？](http://www.cocoachina.com/ios/20141205/10534.html)
 * [iPhone 6 屏幕揭秘](http://www.leiphone.com/news/201412/AGicctn7WvYlxFXB.html)
+* [iPhone屏幕适配，历史及现状](http://www.cocoachina.com/ios/20150130/11076.html)
 
 ## 教程
 * [objc中国](http://objccn.io/)
@@ -38,8 +39,10 @@
 * [Code4App](http://code4app.com)
 
 ## 技巧
+* [App Store App申请审核加速](http://www.cocoachina.com/appstore/20150203/11097.html)
 * [iOS可执行文件瘦身方法](http://blog.cnbang.net/tech/2544/)
 * [iOS开发的一些奇巧淫技](http://www.cocoachina.com/ios/20141229/10783.html)
+* [Localization 的问题和工具](http://www.cocoachina.com/ios/20150130/11077.html)
 
 ## 参考
 * [iOS开发者有价值的工具集](http://blog.jobbole.com/62291/)
