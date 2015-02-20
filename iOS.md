@@ -17,7 +17,6 @@
 * [iOS开发教程：Storyboard全解析](http://www.dasheyin.com/ios_kai_fa_jiao_cheng_storyboard_quan_jie_xi_-_di_yi_bu_fen.html)
 * [Storyboard的简单使用](http://my.oschina.net/plumsoft/blog/53886)
 * [代码手写UI，xib和StoryBoard间的博弈，以及Interface Builder的一些小技巧](http://onevcat.com/2013/12/code-vs-xib-vs-storyboard/)
-* [Beginning UICollectionView In iOS 6](http://www.raywenderlich.com/22324/beginning-uicollectionview-in-ios-6-part-12)
 * [Xcode LLDB Debug教程](http://my.oschina.net/notting/blog/115294)
 * [打包应用程序](http://my.oschina.net/plumsoft/blog/77514)
 * Auto Layout [OneV: AutoLayout（自动布局）入门](http://www.onevcat.com/2012/09/autoayout/) [宇轩：为iPhone6设计自适应布局（一）](http://www.devtalking.com/articles/adaptive-layout-for-iphone6-1/) [IOS 6 自动布局 入门－1](http://blog.csdn.net/gf771115/article/details/37994323) [英文版](http://www.raywenderlich.com/20881/beginning-auto-layout-part-1-of-2)
@@ -25,6 +24,7 @@
 * [Emulating aspect-fit behaviour using AutoLayout constraints in Xcode 6](http://stackoverflow.com/questions/25766747/emulating-aspect-fit-behaviour-using-autolayout-constraints-in-xcode-6)
 
 ## 第三方框架
+* [极速化 CocoaPods](http://www.cocoachina.com/ios/20150123/11002.html)
 * [一些资源集合](http://ruby-china.org/topics/7853)
 * [ReactiveCocoa – iOS开发的新框架](http://blog.jobbole.com/62283/)
 
