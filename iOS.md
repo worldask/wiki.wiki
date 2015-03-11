@@ -22,6 +22,7 @@
 * Auto Layout [OneV: AutoLayout（自动布局）入门](http://www.onevcat.com/2012/09/autoayout/) [宇轩：为iPhone6设计自适应布局（一）](http://www.devtalking.com/articles/adaptive-layout-for-iphone6-1/) [IOS 6 自动布局 入门－1](http://blog.csdn.net/gf771115/article/details/37994323) [英文版](http://www.raywenderlich.com/20881/beginning-auto-layout-part-1-of-2)
 * [ADAPTIVE LAYOUTS FOR iPHONE 6](http://mathewsanders.com/designing-adaptive-layouts-for-iphone-6-plus/)
 * [Emulating aspect-fit behaviour using AutoLayout constraints in Xcode 6](http://stackoverflow.com/questions/25766747/emulating-aspect-fit-behaviour-using-autolayout-constraints-in-xcode-6)
+* [UIResponder](http://southpeak.github.io/blog/2015/03/07/uiresponder/)
 
 ## 第三方框架
 * [极速化 CocoaPods](http://www.cocoachina.com/ios/20150123/11002.html)
