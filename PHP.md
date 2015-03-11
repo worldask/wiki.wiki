@@ -28,6 +28,7 @@
     * [cakephp、yii、kohana性能比较](http://pengqi.me/2011/08/cakephp%E3%80%81yii%E3%80%81kohana%E6%80%A7%E8%83%BD%E6%AF%94%E8%BE%83/)
     * [对于PHP大型开发框架的看法](http://www.cnblogs.com/lajabs/archive/2011/10/14/2212704.html)
 * 性能
+    * [The PHP Benchmark](http://www.phpbench.com/)
     * [大话PHP之性能](http://stblog.baidu-tech.com/?p=1343)
     * [PHP高效率写法](http://blog.csdn.net/21aspnet/article/details/7404054)
     * [网站性能：PHP](http://www.cichui.com/website-performance-php/)
