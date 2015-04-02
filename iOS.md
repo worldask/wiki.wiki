@@ -39,6 +39,9 @@
 * [oschina](http://www.oschina.net/ios/codingList)
 * [Code4App](http://code4app.com)
 
+## 测试
+* [iOS测试与集成工具总结](http://www.infoq.com/cn/news/2015/04/ios-testing-ci)
+
 ## 技巧
 * [App Store App申请审核加速](http://www.cocoachina.com/appstore/20150203/11097.html)
 * [iOS可执行文件瘦身方法](http://blog.cnbang.net/tech/2544/)
